@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Lauro Pontes 👋</h1>
 
 <p align="center">
-  <strong>Backend & Full-Stack Developer</strong><br>
-  TypeScript • Node.js • PostgreSQL • Vue.js • C/C++ • Embedded Systems
+  <strong>Backend Developer · Node.js & TypeScript</strong><br>
+  Fastify • PostgreSQL • REST APIs • Automated testing
 </p>
 
 <p align="center">
@@ -15,45 +15,19 @@
 
 ## About me
 
-I'm a Software Development student at IFCE focused on building reliable backend systems, full-stack applications, and developer tools.
-
-My main stack includes **TypeScript, Node.js, Fastify, PostgreSQL, and Vue.js**. I also have hands-on experience with **embedded systems**, developing firmware in C/C++ for the RP2040 using GPIO, ADC, PWM, I2C, UART, SPI, PIO, DMA, and hardware interrupts.
-
-I enjoy understanding software beyond the interface: from business rules and API design to filesystem safety, automated testing, CI pipelines, and low-level hardware communication.
-
----
+I build REST APIs and developer tools with **Node.js, TypeScript, Fastify, and PostgreSQL**. I study Systems Analysis and Development at IFCE and completed a paid embedded systems residency through EmbarcaTech.
 
 ## Featured projects
 
-### [Adão](https://github.com/Laurowd/Adao)
-
-A local-first CLI for creating and maintaining reliable `AGENTS.md` project instructions.
-
-* Published on npm as [`@laurowd/adao`](https://www.npmjs.com/package/@laurowd/adao)
-* Scans project structure, languages, tools, scripts, and package metadata
-* Detects outdated or inconsistent project instructions
-* Generates deterministic project context without sending files externally
-* Safely updates managed content with backups and concurrent-change protection
-* Includes automated tests, package smoke tests, and CI on Node.js 18 and 22
-
-**Technologies:** TypeScript, Node.js, Vitest, GitHub Actions
-
----
-
 ### [LoanFlow](https://github.com/Laurowd/LoanFlow)
 
-A full-stack mini-fintech for loan simulation, automated approval, manual review, installment tracking, and administrative management.
+A demo lending app with automatic approval, a manual review queue, and installment tracking. Its API handles retries without creating duplicate applications and has integration tests against PostgreSQL.
 
-* JWT authentication and role-based access
-* Loan simulation based on income, credit score, and installment limits
-* Automatic approval and manual review workflows
-* User and administrator dashboards
-* PostgreSQL persistence
-* Backend and frontend separated into clear application layers
+[Read the API and setup docs](https://github.com/Laurowd/LoanFlow#swagger-e-openapi) · [See the CI runs](https://github.com/Laurowd/LoanFlow/actions)
 
-**Technologies:** TypeScript, Fastify, PostgreSQL, Vue 3, Pinia, Vite
+### [Adão](https://github.com/Laurowd/Adao)
 
----
+A TypeScript CLI [published on npm](https://www.npmjs.com/package/@laurowd/adao). It checks whether `AGENTS.md` still matches the project and previews changes before writing them. Tests run on Node.js 18 and 22.
 
 ### [Bomb Defuser](https://github.com/Laurowd/Bomb-Defuser)
 
